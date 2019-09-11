@@ -70,7 +70,7 @@ tree.pollLast()
 tree.higher(1)  // Returns the least element in this set **strictly greater than** the given element, or null if there is no such element.
 tree.ceiling(1)  // Returns the least element in this set **greater than or equal to** the given element, or null if there is no such element.
 tree.lower(1)  // Returns the greatest element in this set **strictly less than** the given element, or null if there is no such element.
-tree.floor(1)  // Returns the greatest element in this set less than or equal to the given element, or null if there is no such element.
+tree.floor(1)  // Returns the greatest element in this set **less than or equal to** the given element, or null if there is no such element.
 tree.first()  // Returns the first (lowest) element currently in this set.
 tree.last()  // Returns the last (highest) element currently in this set.
 ```
