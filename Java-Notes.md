@@ -25,6 +25,15 @@ queue.peek()  // Retrieves but does not removes the head of this queue, or retur
 queue.contains(1) -> boolean
 ```
 
+## Stack
+```
+Stack<Integer> stack = new Stack();
+stack.push(1)
+stack.empty()
+stack.peek()
+stack.pop()
+```
+
 ## HashSet
 ```
 HashSet<Integer> set = new HashSet();
